@@ -1,40 +1,69 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- Basic Page Settings -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Personal portfolio of Md. Rasel.">
+    <meta name="description" content="Md. Rasel - Accounting Student, Finance Enthusiast and Aspiring Professional.">
+    <meta name="author" content="Md. Rasel">
+
     <title>Md. Rasel | Personal Portfolio</title>
 
-    <link rel="stylesheet" href="style.css">
-
+    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <header>
+    <!-- ==============================
+         01. HEADER & NAVIGATION
+    =============================== -->
+    <header class="header">
         <nav class="navbar container">
-            <a href="#" class="logo">Rasel<span>.</span></a>
 
-            <div class="nav-links">
+            <!-- Website Logo -->
+            <a href="#home" class="logo">Rasel<span>.</span></a>
+
+            <!-- Desktop / Mobile Navigation -->
+            <div class="nav-links" id="navLinks">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
                 <a href="#education">Education</a>
                 <a href="#skills">Skills</a>
+                <a href="#activities">Activities</a>
                 <a href="#contact">Contact</a>
             </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
         </nav>
     </header>
 
-    <!-- Hero Section -->
+
+    <!-- ==============================
+         02. HERO / HOME SECTION
+    =============================== -->
+    <main>
+
     <section id="home" class="hero container">
 
         <div class="hero-content">
+
             <p class="greeting">HELLO, I'M</p>
 
             <h1>Md. <span>Rasel</span></h1>
@@ -47,12 +76,15 @@
                 to grow, learn and make a meaningful impact.
             </p>
 
+            <!-- Hero Buttons -->
             <div class="hero-buttons">
                 <a href="#about" class="btn primary-btn">About Me</a>
                 <a href="#contact" class="btn secondary-btn">Contact Me</a>
             </div>
+
         </div>
 
+        <!-- Profile Photograph -->
         <div class="hero-image">
             <div class="image-placeholder">
                 <span>YOUR PHOTO</span>
@@ -61,11 +93,16 @@
 
     </section>
 
-    <!-- About Section -->
+
+    <!-- ==============================
+         03. ABOUT SECTION
+    =============================== -->
     <section id="about" class="section">
+
         <div class="container">
 
             <p class="section-subtitle">GET TO KNOW ME</p>
+
             <h2 class="section-title">About Me</h2>
 
             <div class="about-content">
@@ -85,49 +122,110 @@
             </div>
 
         </div>
+
     </section>
 
-    <!-- Education Section -->
+
+    <!-- ==============================
+         04. EDUCATION SECTION
+    =============================== -->
     <section id="education" class="section light-section">
+
         <div class="container">
 
             <p class="section-subtitle">MY ACADEMIC JOURNEY</p>
+
             <h2 class="section-title">Education</h2>
 
             <div class="info-card">
+
                 <span class="card-year">2021 – 2027</span>
+
                 <h3>Bachelor of Business Administration (BBA)</h3>
+
                 <p>Major in Accounting</p>
+
                 <p>Dhaka College, University of Dhaka</p>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- Skills Section -->
+
+    <!-- ==============================
+         05. PROFESSIONAL SKILLS
+    =============================== -->
     <section id="skills" class="section">
+
         <div class="container">
 
             <p class="section-subtitle">WHAT I KNOW</p>
+
             <h2 class="section-title">My Skills</h2>
 
             <div class="skills-grid">
+
                 <div class="skill-card">Microsoft Excel</div>
+
                 <div class="skill-card">QuickBooks</div>
+
                 <div class="skill-card">Xero</div>
+
                 <div class="skill-card">Power BI</div>
+
                 <div class="skill-card">Financial Analysis</div>
+
                 <div class="skill-card">Accounting & Finance</div>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section light-section">
+
+    <!-- ==============================
+         06. LEADERSHIP & ACTIVITIES
+    =============================== -->
+    <section id="activities" class="section light-section">
+
+        <div class="container">
+
+            <p class="section-subtitle">BEYOND ACADEMICS</p>
+
+            <h2 class="section-title">Activities & Leadership</h2>
+
+            <div class="info-card">
+
+                <span class="card-year">Leadership Experience</span>
+
+                <h3>Dhaka College Business Club (DCBC)</h3>
+
+                <p>Organizing Secretary (Honours)</p>
+
+                <p>
+                    Engaged in organizational activities,
+                    event management, teamwork and student development.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         07. CONTACT SECTION
+    =============================== -->
+    <section id="contact" class="section">
+
         <div class="container contact-content">
 
             <p class="section-subtitle">LET'S CONNECT</p>
+
             <h2 class="section-title">Get In Touch</h2>
 
             <p>
@@ -136,23 +234,90 @@
             </p>
 
             <div class="contact-links">
-                <a href="mailto:rasel304051@gmail.com">Email Me</a>
 
-                <a href="https://www.linkedin.com/in/rasel304051/"
-                   target="_blank" rel="noopener noreferrer">
+                <a href="mailto:your-email@example.com">
+                    Email Me
+                </a>
+
+                <a href="https://www.linkedin.com/in/your-profile/"
+                   target="_blank"
+                   rel="noopener noreferrer">
                     LinkedIn
                 </a>
 
-                
+                <a href="https://github.com/your-username"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2027 Md. Rasel. All Rights Reserved.</p>
+    </main>
+
+
+    <!-- ==============================
+         08. FOOTER
+    =============================== -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p>© 2027 Md. Rasel. All Rights Reserved.</p>
+
+            <a href="#home">Back to Top ↑</a>
+
+        </div>
+
     </footer>
+
+
+    <!-- ==============================
+         09. MOBILE NAVIGATION SCRIPT
+    =============================== -->
+    <script>
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        // Open and close mobile menu
+        menuToggle.addEventListener("click", function () {
+
+            const isOpen = navLinks.classList.toggle("active");
+
+            menuToggle.classList.toggle("open", isOpen);
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+
+        });
+
+        // Close menu after clicking a navigation link
+        document.querySelectorAll(".nav-links a").forEach(link => {
+
+            link.addEventListener("click", function () {
+
+                navLinks.classList.remove("active");
+
+                menuToggle.classList.remove("open");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+
+            });
+
+        });
+
+    </script>
 
 </body>
 </html>
