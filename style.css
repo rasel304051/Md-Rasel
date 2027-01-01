@@ -310,6 +310,12 @@ button {
 05. EDUCATION & EXPERIENCE CARDS
 ========================================== */
 
+.activities-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 .info-card {
     max-width: 750px;
     padding: 30px;
