@@ -36,37 +36,24 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid #eeeeee;
-}
-
-.navbar {
-    height: 75px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    background: #182b49;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 
 .logo {
     font-size: 26px;
     font-weight: 800;
-    color: #182b49;
+    color: #ffffff;
 }
 
 .logo span {
     color: #4b83f5;
 }
 
-.nav-links {
-    display: flex;
-    gap: 30px;
-}
-
 .nav-links a {
     font-size: 14px;
     font-weight: 500;
-    color: #555e6c;
+    color: #cbd5e1;
     transition: color 0.3s ease;
 }
 
